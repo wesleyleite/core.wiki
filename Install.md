@@ -1,4 +1,3 @@
-# INSTALL
 
 ```
   $ git clone https://github.com/wesleyleite/core.git
