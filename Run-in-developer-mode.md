@@ -7,3 +7,8 @@ The Flask has a way server, that can be used to create or edit resources, that s
 ```
 
 at point, any request can be sent on port 5000 with your client.
+
+
+## Warning
+
+To run this in production, you should disable debugging and modify the connection password.
