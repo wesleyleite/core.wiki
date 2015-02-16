@@ -99,6 +99,7 @@ NameVirtualHost *:80
     <Directory /home/disco/Develop/midware/core>
         WSGIProcessGroup coreapp
         WSGIApplicationGroup %{GLOBAL}
+        WSGIPassAuthorization On
         Order deny,allow
         Allow from all
     </Directory>
