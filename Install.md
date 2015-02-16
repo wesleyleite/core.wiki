@@ -18,3 +18,5 @@ See below how to do.
   $ sudo pip install -r requirements.txt
 ```
 
+python-dev may be necessary.
+
