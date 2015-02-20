@@ -46,7 +46,7 @@ BMODULE_NAME = Blueprint('BMODULE_NAME', __name__,
 ''' route no login required '''
 @BMODULE_NAME.route('/BMODULE_NAME/im', methods=['GET'])
 def im_is():
-     return jsonify(im='wesley')
+     return jsonify(im='core')
 
 ''' route with login required '''
 @BMODULE_NAME.route('/BMODULE_NAME/develop', methods=['GET'])
@@ -69,7 +69,7 @@ to test your call just start the application and use your web browser or command
 ```bash
 $ curl -X 'GET' http://localhost:5000/BMODULE_NAME/im
 {
-  "im": "wesley"
+  "im": "core"
 }
 
 # develop login required 
