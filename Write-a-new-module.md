@@ -57,8 +57,7 @@ def whodevelop():
 ```
 save this file in BMODULE_NAMES's directory, as previously oriented.
 
-on root core found file **load_modules.sh** it receives as parameter the directory name, our module, 
-will speak to the core load this module, through two entrances.
+on root core found file **load_modules.sh** it receives as parameter the directory name (our module), will speak to the core load this module, through two entrances.
 
 the register of blue_print in blue_register.py and import module in imports.py.
 
