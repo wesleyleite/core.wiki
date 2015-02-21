@@ -6,7 +6,7 @@ is not diferent of creating a module in python, just only follow the declaration
 
 this is the declaration mandatory default.
 
-**__init__.py**
+**\__init\__.py**
 ```python 
 # *-* coding: utf-8 *-*
 from flask import Blueprint, jsonify
