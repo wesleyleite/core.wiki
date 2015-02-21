@@ -34,7 +34,7 @@ all directory module name must have let 's' on the end name, just to make sure t
 
 Below a small example of a module, with route and output.
 
-**__init__.py**
+**\__init\__.py**
 ```python 
 # *-* coding: utf-8 *-*
 from flask import Blueprint, jsonify
