@@ -57,12 +57,12 @@ def whodevelop():
 ```
 save this file in BMODULE_NAMES's directory, as previously oriented.
 
-on root core found file **load_modules.sh** it receives as parameter the directory name (our module), will speak to the core load this module, through two entrances.
+on root core found file **modules.sh** it receives as parameter the directory name (our module), will speak to the core load this module, through two entrances.
 
 the register of blue_print in blue_register.py and import module in imports.py.
 
 ```bash
-$ ./load_modules.sh BMODULE_NAMES
+$ ./modules.sh add BMODULE_NAMES
 ```
 
 to test your call just start the application and use your web browser or command line.
@@ -77,4 +77,17 @@ $ curl -X 'GET' http://localhost:5000/BMODULE_NAME/im
 $ curl -X 'GET' http://localhost:5000/BMODULE_NAME/develop
 Unauthorized Access
 
+```
+## Remove module
+
+To remove a specific module use:
+
+```shell
+$ ./module.sh rm BMODULE_NAME
+```
+
+To remove all module use:
+
+```shell 
+$ ./module.sh rm
 ```
